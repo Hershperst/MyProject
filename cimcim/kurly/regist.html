@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 제목 -->
+    <title>회원가입 - 컬리</title>
+    <link rel="stylesheet" href="style_regist.css">
+</head>
+<body>
+    <!-- 헤더 부분 -->
+    <header>
+        <!-- 윗 줄부분 : 로고, 하이퍼링크(글자), 검색창, 클릭시 링크로 이어지는 이미지  -->
+        <span class="left_align">
+            <img src="logo.PNG"alt=""/>
+            <a href="https://www.kurly.com/main"><strong>마켓컬리 </strong></a>
+            <a href="https://www.kurly.com/main/beauty"><strong> 뷰티컬리 </strong></a></span>
+        
+        <span>
+            <input type="text"></span>
+        
+        <span class="right_align">
+            <img src="num1.PNG"alt=""/><!-- (구현 못함) -->
+            <a href="https://www.kurly.com/member/login?internalUrl=%2Fmypage%2Fpick%2Flist"><img src="num2.PNG"></a>
+            <a href="https://www.kurly.com/cart"><img src="num3.PNG"></a></span>
+        
+        <!-- 두 번째 줄 : 카테고리 이미지, 하이퍼링크(글자), 클릭시 링크로 이어지는 이미지-->
+        <nav>
+            <span class="left_align"><img src="categoty.PNG"alt=""/></span><!-- (구현 못함) -->
+
+            <span>
+                <a href="https://www.kurly.com/collection-groups/market-best?site=MARKET">베스트 </a>
+                <a href="https://www.kurly.com/collection-groups/market-sales-group?site=MARKET">세일 </a>
+                <a href="https://www.kurly.com/panels/fashion?site=MARKET">패션 </a>
+                <a href="https://www.kurly.com/panels/living?site=MARKET">리빙 </a>
+                <a href="https://www.kurly.com/collection-groups/market-newproduct?site=MARKET">신상 </a>
+                <a href="https://www.kurly.com/market-benefit">특가/혜택 </a></span>
+
+            <span class="right_align"><a href="https://www.kurly.com/user-guide/delivery"><img src="nav.PNG"></a></span>
+            
+        </nav>
+        <hr>
+    </header>
+
+    <!-- 회원가입 부분 -->
+    <h2>회원가입</h2>
+    <h6>* 필수입력사항</h6>
+    <hr>
+    
+    <!-- 회원가입 : 손수 입력, 선택 -->
+    <form action="/" method="post" id="registForm">
+        <!-- 손수 입력 -->
+        <div>
+            <label>아이디*</label>
+            <input type="text" id="userId" name="userId"></div>
+        <div>
+            <label>비밀번호*</label>
+            <input type="password" id="password" name="password"></div>
+        <div>
+            <label>비밀번호확인*</label>
+            <input type="password" id="passwordConfirm" name="passwordConfirm"></div>
+        <div>
+            <label>이름*</label>
+            <input type="text" id="userName" name="userName"></div>
+        <div>
+            <label>이메일*</label>
+            <input type="text" id="email" name="email"> 
+
+            <!-- 이메일 선택 -->
+            <select id="emailDomain" name="emailDomain">
+                <option value="naver.com">naver.com</option>
+                <option value="gmail.com">gmail.com</option>
+                <option value="hanmail.net">hanmail.net</option>
+                <option value="kakao.com">kakao.com</option>
+                <option value="daum.net">daum.net</option>
+                <option value="hotmail.com">hotmail.com</option>
+                <option value="yahoo.co.kr">yahoo.co.kr</option>
+                <option value="self">직접 입력</option>
+            </select></div>
+
+        <!-- 손수입력 -->
+         <div>
+            <label>휴대폰*</label>
+            <input type="text" id="phone" name="phone"></div>
+        <div>
+            <label>주소*</label>
+            <textarea id="address" name="address"></textarea><h6>배송지에 따라 상품 정보가 달라질 수 있습니다.</h6></div>
+        <div>
+            <label>성별</label>
+            <input type="radio" name="sex" value="man">
+            <label>남자</label>
+
+            <!-- 성별 선택 -->
+            <input type="radio" name="sex" value="woman">
+            <label>여자</label>
+            <input type="radio" name="sex" value="non">
+            <label>선택안함</label></div>
+            
+
+        <!-- 생년월일 입력 -->
+        <div>
+            <label>생년월일</label>
+            <span><input type="text"><input type="text"><input type="text"></span></div>
+
+        <!-- 손수 입력, 선택 -->
+         <div>
+            <label>추가입력 사항</label>
+            <input type="checkbox" name="way" value="fri">친구초대 추천인 아이디
+            <input type="text"></div>
+        <hr>
+
+        <!-- 이용약관동의 부분 : 선택 -->
+            <p><label>이용약관동의*</label><input type="checkbox" id="agreeAll" name="agree" value="all-agree">
+                <span>전체 동의합니다.</span><br><span>선택항목에 동의하지 않은 경우도 회원가입 및 일반적인 서비스를 이용할 수 있습니다.</span></p>
+            <p><input type="checkbox" id="agree1" name="agree" value="agree1"> <span>이용약관 동의(필수)</span></p>
+            <p><input type="checkbox" id="agree2" name="agree" value="agree2"> <span>개인정보 수집.이용 동의(필수)</span></p>
+            <p><input type="checkbox" name="agree" value="agree3"> <span>마케팅 광고 활용을 위한 수집 및 이용 동의(선택)</span></p>
+            <p><input type="checkbox" name="agree" value="agree4"> <span>무료배송,할인쿠폰 등 혜택/정보 수신 동의(선택)</span></p>
+            <p><input type="radio" name="contact" value="SMS">SMS<input type="radio" name="contact" value="email">이메일</p>
+            <p><input type="checkbox" id="agree5" name="agree" value="agree5"> <span>본인은 만 14세 이상입니다.(필수)</span></p>
+        <hr>
+
+        <!-- 입력 내용 전송 -->
+        <input type="submit" id="submitBtn" value="회원가입">
+
+    </form>
+
+    <script src="regist.js"></script>
+</body>
+</html>
